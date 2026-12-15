@@ -1,0 +1,1747 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Incredible Food House | Good Food ★ Great Mood — Purok-13, Poblacion (Bahbah), Agusan del Sur 8500</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Fraunces:opsz,wght@9..144,800;9..144,900&family=Orbitron:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Orbitron', 'sans-serif'],
+            logoSerif: ['Fraunces', 'Georgia', 'serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            forest: {
+              950: '#03180c',
+              900: '#062614',
+              800: '#0a3b1f',
+              700: '#008B3D',
+            },
+            brandEmerald: '#008B3D',
+            brandLime: '#5AC22E',
+            brandYellow: '#F3E812',
+            brandRed: '#E32626',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      max-width: 100%;
+      overflow-x: hidden;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* Multi-layered Emerald, Lime & Golden-Yellow Logo-Inspired Gradient Background */
+    body {
+      background-color: #03180c;
+      background-image:
+        radial-gradient(circle at 12% 14%, rgba(90, 194, 46, 0.25) 0%, transparent 42%),
+        radial-gradient(circle at 88% 12%, rgba(243, 232, 18, 0.18) 0%, transparent 42%),
+        radial-gradient(circle at 50% 46%, rgba(0, 139, 61, 0.26) 0%, transparent 55%),
+        radial-gradient(circle at 16% 84%, rgba(227, 38, 38, 0.14) 0%, transparent 42%),
+        radial-gradient(circle at 84% 86%, rgba(90, 194, 46, 0.22) 0%, transparent 46%),
+        linear-gradient(145deg, #03180c 0%, #072e18 40%, #0b4423 72%, #041d0f 100%);
+      background-attachment: fixed;
+      color: #f8fafc;
+    }
+
+    /* Animated Ambient Orbs */
+    .ambient-orb {
+      position: fixed;
+      border-radius: 9999px;
+      filter: blur(95px);
+      pointer-events: none;
+      z-index: 0;
+      animation: floatOrb 18s ease-in-out infinite alternate;
+    }
+
+    @keyframes floatOrb {
+      0% { transform: translate(0px, 0px) scale(1); }
+      50% { transform: translate(24px, -20px) scale(1.06); }
+      100% { transform: translate(-18px, 22px) scale(0.96); }
+    }
+
+    @keyframes logoFloat {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-8px) rotate(1deg); }
+    }
+
+    .logo-float {
+      animation: logoFloat 6s ease-in-out infinite;
+    }
+
+    /* Full Glassmorphism Theme Panels & Cards */
+    .glass-panel {
+      background: rgba(6, 36, 19, 0.58);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(90, 194, 46, 0.28);
+      box-shadow: 0 20px 50px rgba(1, 12, 6, 0.55), inset 0 1px 0 0 rgba(255, 255, 255, 0.16);
+    }
+
+    .glass-card {
+      background: linear-gradient(145deg, rgba(10, 56, 30, 0.56) 0%, rgba(4, 24, 13, 0.72) 100%);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(90, 194, 46, 0.24);
+      box-shadow: 0 12px 32px rgba(1, 14, 7, 0.52), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .glass-card:hover {
+      border-color: rgba(243, 232, 18, 0.55);
+      box-shadow: 0 18px 40px -6px rgba(90, 194, 46, 0.28), 0 0 24px rgba(243, 232, 18, 0.18), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+      transform: translateY(-3px);
+    }
+
+    .glass-input {
+      background: rgba(3, 20, 10, 0.76);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(90, 194, 46, 0.3);
+      color: #f8fafc;
+      color-scheme: dark;
+      transition: border-color 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+    }
+
+    .glass-input:focus {
+      outline: none;
+      border-color: #F3E812;
+      box-shadow: 0 0 0 3px rgba(243, 232, 18, 0.22), 0 0 18px rgba(90, 194, 46, 0.24);
+      background: rgba(6, 34, 18, 0.9);
+    }
+
+    /* Logo-Matched Lime-to-Yellow & Crisp White Gradients */
+    .text-logo-lime {
+      background: linear-gradient(180deg, #ffffff 0%, #d9f99d 45%, #5AC22E 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      filter: drop-shadow(0 3px 10px rgba(90, 194, 46, 0.35));
+    }
+
+    .text-logo-yellow {
+      background: linear-gradient(180deg, #fef9c3 0%, #F3E812 52%, #a3e635 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      filter: drop-shadow(0 3px 12px rgba(243, 232, 18, 0.35));
+    }
+
+    /* Primary & Secondary Logo-Themed Action Buttons */
+    .btn-brand-yellow {
+      background: linear-gradient(135deg, #fef08a 0%, #F3E812 50%, #84cc16 100%);
+      color: #042110;
+      box-shadow: 0 6px 24px rgba(243, 232, 18, 0.35), inset 0 1px 1px rgba(255, 255, 255, 0.8);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .btn-brand-yellow:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 30px rgba(243, 232, 18, 0.55), inset 0 1px 1px rgba(255, 255, 255, 0.9);
+    }
+    .btn-brand-yellow:active {
+      transform: translateY(0);
+    }
+
+    .btn-brand-emerald {
+      background: linear-gradient(135deg, #5AC22E 0%, #008B3D 100%);
+      color: #ffffff;
+      box-shadow: 0 6px 24px rgba(0, 139, 61, 0.45), inset 0 1px 1px rgba(255, 255, 255, 0.35);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .btn-brand-emerald:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 28px rgba(90, 194, 46, 0.6);
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #03180c;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: linear-gradient(180deg, #5AC22E, #F3E812);
+      border-radius: 999px;
+    }
+
+    /* Ambient Particle Canvas */
+    #cosmic-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    /* Active Seating Zone Card */
+    .seat-zone-card.active {
+      border-color: #F3E812;
+      background: linear-gradient(145deg, rgba(90, 194, 46, 0.28), rgba(243, 232, 18, 0.16));
+      box-shadow: 0 0 25px rgba(243, 232, 18, 0.28);
+    }
+
+    /* Anchor Scroll Offset for Sticky Navbar */
+    section[id] {
+      scroll-margin-top: 6.5rem;
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-[#F3E812] selection:text-[#042110]">
+
+  <!-- Animated Emerald & Golden Particle Canvas -->
+  <canvas id="cosmic-canvas"></canvas>
+
+  <!-- Ambient Floating Gradient Glow Orbs -->
+  <div class="ambient-orb w-80 sm:w-96 h-80 sm:h-96 bg-[#5AC22E]/20 -top-20 -left-20"></div>
+  <div class="ambient-orb w-96 sm:w-[28rem] h-96 sm:h-[28rem] bg-[#F3E812]/15 top-1/4 -right-24" style="animation-delay: -6s;"></div>
+  <div class="ambient-orb w-72 sm:w-80 h-72 sm:h-80 bg-[#008B3D]/25 bottom-16 left-1/3" style="animation-delay: -10s;"></div>
+
+  <!-- ===================================================================== -->
+  <!-- 1. FIXED GLASSMORPHIC NAVIGATION BAR                                  -->
+  <!-- ===================================================================== -->
+  <header class="fixed top-0 left-0 right-0 z-40 px-3 sm:px-6 pt-3">
+    <nav aria-label="Primary Navigation" class="max-w-7xl mx-auto glass-panel rounded-2xl px-4 sm:px-6 py-3 flex items-center justify-between gap-3">
+      <!-- Brand Logo & Name -->
+      <a href="#home" class="flex items-center gap-3 group min-w-0">
+        <div class="relative w-11 h-11 sm:w-12 sm:h-12 flex-shrink-0 transition-transform duration-300 group-hover:scale-105">
+          <!-- Crisp Circular Incredible Food House SVG Icon -->
+          <svg viewBox="0 0 400 400" class="w-full h-full drop-shadow-[0_0_10px_rgba(90,194,46,0.55)]" aria-hidden="true">
+            <circle cx="200" cy="200" r="192" fill="#5AC22E" />
+            <circle cx="200" cy="200" r="176" fill="#FFFFFF" />
+            <circle cx="200" cy="200" r="160" fill="#008B3D" />
+            <circle cx="200" cy="202" r="96" fill="#FFFFFF" />
+            <circle cx="200" cy="202" r="82" fill="#008B3D" />
+            <!-- Fork -->
+            <g transform="rotate(-11 200 100)">
+              <rect x="174" y="42" width="52" height="62" rx="14" fill="#FFFFFF" />
+              <rect x="183" y="42" width="6" height="36" rx="3" fill="#008B3D" />
+              <rect x="197" y="42" width="6" height="36" rx="3" fill="#008B3D" />
+              <rect x="211" y="42" width="6" height="36" rx="3" fill="#008B3D" />
+              <rect x="191" y="96" width="18" height="36" rx="4" fill="#FFFFFF" />
+            </g>
+            <!-- Fist Silhouette -->
+            <g fill="#FFFFFF" stroke="#008B3D" stroke-width="5" stroke-linejoin="round">
+              <rect x="150" y="146" width="52" height="74" rx="18" />
+              <rect x="200" y="138" width="46" height="28" rx="10" transform="rotate(-10 223 152)" />
+              <rect x="202" y="164" width="52" height="28" rx="10" transform="rotate(-8 228 178)" />
+              <rect x="200" y="190" width="50" height="28" rx="10" transform="rotate(-6 225 204)" />
+              <rect x="196" y="216" width="46" height="26" rx="10" transform="rotate(-4 219 229)" />
+              <path d="M162 214 L228 214 L222 254 Q192 264 166 250 Z" />
+              <rect x="176" y="166" width="38" height="26" rx="11" transform="rotate(14 195 179)" />
+            </g>
+            <!-- Bottom Red Star -->
+            <polygon points="200,310 207,328 226,328 211,339 216,357 200,346 184,357 189,339 174,328 193,328" fill="#E32626" />
+          </svg>
+        </div>
+
+        <div class="truncate">
+          <div class="flex items-center gap-1.5">
+            <span class="font-logoSerif font-black text-base sm:text-xl tracking-tight text-logo-yellow truncate">Incredible Food House</span>
+          </div>
+          <p class="text-[10px] sm:text-xs font-bold tracking-[0.12em] text-[#9be870] uppercase truncate">Purok-13, Poblacion (Bahbah)</p>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <div class="hidden lg:flex items-center gap-6 xl:gap-7 text-sm font-medium text-slate-100">
+        <a href="#home" class="hover:text-[#F3E812] transition-colors">Home</a>
+        <a href="#menu" class="hover:text-[#F3E812] transition-colors">Signature Menu</a>
+        <a href="#reservation" class="hover:text-[#F3E812] transition-colors">Reserve a Table</a>
+        <a href="#reviews" class="hover:text-[#F3E812] transition-colors">Reviews</a>
+        <a href="#contact" class="hover:text-[#F3E812] transition-colors">Location & Contact</a>
+      </div>
+
+      <!-- Right Action Controls -->
+      <div class="flex items-center gap-2 sm:gap-3 flex-shrink-0">
+        <!-- Pre-Order Cart Trigger -->
+        <button type="button" onclick="toggleCartDrawer(true)" aria-label="Open Pre-Order Tray" class="relative p-2.5 sm:px-3.5 sm:py-2.5 rounded-xl glass-card text-slate-100 hover:text-[#F3E812] flex items-center gap-2">
+          <svg class="w-4 h-4 text-[#5AC22E] flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2v0a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/>
+          </svg>
+          <span class="hidden md:inline text-xs font-semibold">Pre-Order</span>
+          <span id="nav-cart-count" class="min-w-[20px] h-5 px-1.5 rounded-full bg-[#E32626] text-white text-[11px] font-bold flex items-center justify-center shadow-md">0</span>
+        </button>
+
+        <!-- Reserve Now CTA -->
+        <a href="#reservation" class="btn-brand-yellow px-3.5 sm:px-5 py-2.5 rounded-xl font-display font-bold text-xs sm:text-sm tracking-wide flex items-center gap-2 whitespace-nowrap">
+          <svg class="w-4 h-4 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/><path d="m9 16 2 2 4-4"/>
+          </svg>
+          <span>Book Now</span>
+        </a>
+
+        <!-- Mobile Menu Hamburger Button -->
+        <button type="button" id="mobile-menu-btn" onclick="toggleMobileMenu()" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle Navigation Menu" class="lg:hidden p-2.5 rounded-xl glass-card text-slate-200 hover:text-[#F3E812]">
+          <svg id="hamburger-icon" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/>
+          </svg>
+          <svg id="close-menu-icon" class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 6 6 18"/><path d="m6 6 12 12"/>
+          </svg>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden max-w-7xl mx-auto mt-2 glass-panel rounded-2xl p-3 space-y-1.5 border border-[#5AC22E]/40 shadow-2xl">
+      <a href="#home" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-xl hover:bg-white/10 font-medium text-sm">Home</a>
+      <a href="#menu" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-xl hover:bg-white/10 font-medium text-sm">Signature Menu & Barkada Boodles</a>
+      <a href="#reservation" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-xl hover:bg-white/10 font-bold text-sm text-[#F3E812]">Reserve a Table (VIP Pass)</a>
+      <a href="#reviews" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-xl hover:bg-white/10 font-medium text-sm">Customer Reviews</a>
+      <a href="#contact" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-xl hover:bg-white/10 font-medium text-sm">Location & Contact Details</a>
+    </div>
+  </header>
+
+  <main class="relative z-10">
+
+    <!-- ===================================================================== -->
+    <!-- 2. IMMERSIVE HERO SECTION WITH FAITHFUL CIRCULAR LOGO EMBLEM          -->
+    <!-- ===================================================================== -->
+    <section id="home" class="max-w-7xl mx-auto px-4 sm:px-6 pt-28 pb-16 min-h-screen flex items-center">
+      <div class="w-full glass-panel rounded-3xl p-6 sm:p-10 lg:p-12 xl:p-14 relative overflow-hidden border border-[#5AC22E]/35">
+        <!-- Lime & Yellow Glow Accents -->
+        <div class="absolute -top-24 -right-24 w-72 h-72 rounded-full bg-gradient-to-br from-[#F3E812]/20 via-[#5AC22E]/20 to-transparent blur-2xl pointer-events-none"></div>
+        <div class="absolute -bottom-24 -left-24 w-72 h-72 rounded-full bg-gradient-to-tr from-[#008B3D]/30 via-[#5AC22E]/20 to-transparent blur-2xl pointer-events-none"></div>
+
+        <div class="grid lg:grid-cols-12 gap-8 lg:gap-10 items-center relative z-10">
+          <!-- Left 7 Columns: Hero Headlines & Actions -->
+          <div class="lg:col-span-7 text-center lg:text-left space-y-6">
+            <!-- Exact Location & Live Status Pill -->
+            <div class="inline-flex flex-wrap items-center justify-center lg:justify-start gap-2.5 px-4 py-2 rounded-full bg-[#03180c]/75 border border-[#5AC22E]/45 shadow-lg">
+              <span class="flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-[#F3E812]">
+                <svg class="w-4 h-4 text-[#E32626] flex-shrink-0" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 0 1 0-5 2.5 2.5 0 0 1 0 5z"/>
+                </svg>
+                Purok-13, Poblacion (Bahbah), Agusan del Sur 8500
+              </span>
+              <span class="hidden sm:inline text-emerald-700">|</span>
+              <span class="flex items-center gap-1.5 text-xs font-semibold text-[#7ae549]">
+                <span class="w-2 h-2 rounded-full bg-[#5AC22E] animate-ping"></span>
+                Open Daily • 10AM – 10PM
+              </span>
+            </div>
+
+            <!-- Logo-Inspired Headline -->
+            <div class="space-y-2">
+              <h1 class="font-logoSerif font-black text-4xl sm:text-5xl lg:text-6xl xl:text-[4.25rem] tracking-tight leading-[1.06]">
+                <span class="text-logo-yellow block">Incredible</span>
+                <span class="text-logo-lime block mt-1">Food House</span>
+              </h1>
+              <!-- Tagline Banner -->
+              <div class="inline-flex items-center justify-center lg:justify-start gap-2 sm:gap-3 pt-2">
+                <span class="h-[2px] w-6 sm:w-12 bg-gradient-to-r from-transparent to-[#5AC22E]"></span>
+                <p class="font-display font-bold text-xs sm:text-base lg:text-lg tracking-[0.2em] sm:tracking-[0.24em] text-white uppercase">
+                  GOOD FOOD <span class="text-[#E32626] mx-1">★</span> GREAT MOOD
+                </p>
+                <span class="h-[2px] w-6 sm:w-12 bg-gradient-to-l from-transparent to-[#5AC22E]"></span>
+              </div>
+            </div>
+
+            <p class="text-emerald-50/90 text-sm sm:text-base lg:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+              Welcome to <strong class="text-[#F3E812]">Incredible Food House</strong> in <strong class="text-white">Purok-13, Poblacion (Bahbah), Agusan del Sur 8500</strong>! Gather your family and barkada for bold, unforgettable Filipino favorites, colossal boodle feasts, sizzling platters, and refreshing coolers.
+            </p>
+
+            <!-- Primary CTA Buttons -->
+            <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5 sm:gap-4 pt-1">
+              <a href="#reservation" class="w-full sm:w-auto btn-brand-yellow px-7 py-4 rounded-2xl font-display font-extrabold text-xs sm:text-sm tracking-wider uppercase flex items-center justify-center gap-2.5">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/><path d="m9 16 2 2 4-4"/>
+                </svg>
+                <span>Reserve a Table</span>
+              </a>
+              <a href="#menu" class="w-full sm:w-auto px-7 py-4 rounded-2xl glass-card font-display font-bold text-xs sm:text-sm tracking-wider uppercase text-white hover:text-[#F3E812] flex items-center justify-center gap-2.5 border border-[#5AC22E]/45">
+                <svg class="w-5 h-5 text-[#5AC22E]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3">
+                  <path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2v0a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/>
+                </svg>
+                <span>Explore Menu</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right 5 Columns: Faithfully Recreated Circular Logo SVG -->
+          <div class="lg:col-span-5 flex items-center justify-center">
+            <div class="relative w-full max-w-[380px] sm:max-w-[410px] mx-auto flex items-center justify-center logo-float">
+              <!-- Ambient Lime & Yellow Halo behind Logo -->
+              <div class="absolute inset-4 rounded-full bg-gradient-to-tr from-[#5AC22E]/35 via-[#F3E812]/25 to-[#008B3D]/35 blur-2xl pointer-events-none"></div>
+
+              <!-- High-Detail Custom Inline SVG Recreation of Incredible Food House Circular Logo -->
+              <svg viewBox="0 0 420 420" class="w-full h-auto drop-shadow-[0_18px_36px_rgba(0,0,0,0.65)] relative z-10" role="img" aria-label="Incredible Food House Official Logo">
+                <defs>
+                  <!-- Curved Text Paths matching the left and right arcs of the green band -->
+                  <path id="leftArcTextPath" d="M 134,326 A 142,142 0 0,1 146,72" />
+                  <path id="rightArcTextPath" d="M 256,66 A 142,142 0 0,1 264,334" />
+                </defs>
+
+                <!-- 1. Outer Lime Green Border Ring (#5AC22E) -->
+                <circle cx="210" cy="210" r="198" fill="#5AC22E" />
+                <!-- 2. Clean White Inner Ring -->
+                <circle cx="210" cy="210" r="181" fill="#FFFFFF" />
+                <!-- 3. Deep Emerald-Forest Green Circular Band (#008B3D) -->
+                <circle cx="210" cy="210" r="165" fill="#008B3D" />
+
+                <!-- 4. Curved Bold Yellow Slab-Serif Text: "incredible" & "food house" -->
+                <text fill="#F3E812" font-family="Fraunces, Georgia, serif" font-weight="900" font-size="45" letter-spacing="1.5">
+                  <textPath href="#leftArcTextPath" startOffset="50%" text-anchor="middle">incredible</textPath>
+                </text>
+                <text fill="#F3E812" font-family="Fraunces, Georgia, serif" font-weight="900" font-size="44" letter-spacing="1.5">
+                  <textPath href="#rightArcTextPath" startOffset="50%" text-anchor="middle">food house</textPath>
+                </text>
+
+                <!-- 5. Inner White Circle & Emerald Inner Field -->
+                <circle cx="210" cy="214" r="98" fill="#FFFFFF" />
+                <circle cx="210" cy="214" r="84" fill="#008B3D" />
+
+                <!-- 6. White 4-Pronged Fork Gripped & Pointing Up Through Top Ring -->
+                <g transform="rotate(-11 210 112)">
+                  <!-- Outer Emerald Halo around Fork Top -->
+                  <rect x="178" y="42" width="64" height="72" rx="18" fill="#008B3D" />
+                  <!-- White Fork Head -->
+                  <rect x="183" y="47" width="54" height="63" rx="14" fill="#FFFFFF" />
+                  <!-- 3 Negative-Space Tine Slots creating 4 Prongs -->
+                  <rect x="192" y="46" width="5.5" height="36" rx="2.75" fill="#008B3D" />
+                  <rect x="207" y="46" width="5.5" height="36" rx="2.75" fill="#008B3D" />
+                  <rect x="222" y="46" width="5.5" height="36" rx="2.75" fill="#008B3D" />
+                  <!-- Fork Neck -->
+                  <rect x="200" y="102" width="20" height="44" rx="4" fill="#FFFFFF" stroke="#008B3D" stroke-width="4" />
+                </g>
+
+                <!-- 7. Comic-Ink Illustrated Clenched Fist Gripping the Fork -->
+                <g stroke="#008B3D" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+                  <!-- Left Palm & Knuckle Structure -->
+                  <path d="M168 158 C153 162 146 184 148 212 C150 236 160 256 178 266 L228 266 L236 238 L216 156 Z" fill="#FFFFFF" />
+                  <!-- Left Ink Shading Accents -->
+                  <path d="M150 202 L166 205 M149 216 L165 218 M153 230 L170 232" stroke="#008B3D" stroke-width="4" />
+
+                  <!-- Four Curled Fingers on Right -->
+                  <rect x="210" y="146" width="46" height="27" rx="11" transform="rotate(-11 233 160)" fill="#FFFFFF" />
+                  <rect x="214" y="171" width="52" height="28" rx="11" transform="rotate(-8 240 185)" fill="#FFFFFF" />
+                  <rect x="212" y="197" width="51" height="28" rx="11" transform="rotate(-6 237 211)" fill="#FFFFFF" />
+                  <rect x="207" y="223" width="47" height="26" rx="11" transform="rotate(-4 230 236)" fill="#FFFFFF" />
+
+                  <!-- Thumb Wrapped Boldly Across the Front -->
+                  <path d="M174 176 C192 170 212 176 218 192 C222 204 210 214 194 210 C182 207 174 198 172 188 Z" fill="#FFFFFF" />
+                  <!-- Palm Crease Line -->
+                  <path d="M188 212 Q 194 232 186 248" fill="none" stroke="#008B3D" stroke-width="4.5" />
+                </g>
+
+                <!-- 8. Vibrant Red 5-Point Star at Bottom Center (#E32626) -->
+                <polygon points="210,322 217,340 237,340 221,352 227,370 210,359 193,370 199,352 183,340 203,340" fill="#E32626" />
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Highlights Row -->
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 mt-10 pt-8 border-t border-[#5AC22E]/25">
+          <div class="glass-card rounded-2xl p-4 flex items-center gap-3.5">
+            <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-[#F3E812]/20 border border-[#F3E812]/45 flex items-center justify-center text-[#F3E812] flex-shrink-0">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <div class="min-w-0">
+              <p class="font-display font-extrabold text-base sm:text-lg text-white">4.9 ★ Rated</p>
+              <p class="text-xs text-emerald-200/80 truncate">Bahbah Favorite</p>
+            </div>
+          </div>
+
+          <div class="glass-card rounded-2xl p-4 flex items-center gap-3.5">
+            <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-[#5AC22E]/20 border border-[#5AC22E]/45 flex items-center justify-center text-[#7ae549] flex-shrink-0">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 2s.5 3.5-2 6c-2.2 2.2-3.5 3.8-3.5 6.5A5.5 5.5 0 0 0 13.5 20a5.5 5.5 0 0 0 5.5-5.5c0-4.2-3.2-7.8-5.5-12.5z"/></svg>
+            </div>
+            <div class="min-w-0">
+              <p class="font-display font-extrabold text-base sm:text-lg text-white">Fresh Grill</p>
+              <p class="text-xs text-emerald-200/80 truncate">Generous Servings</p>
+            </div>
+          </div>
+
+          <div class="glass-card rounded-2xl p-4 flex items-center gap-3.5">
+            <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-[#E32626]/20 border border-[#E32626]/45 flex items-center justify-center text-[#ff6b6b] flex-shrink-0">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <div class="min-w-0">
+              <p class="font-display font-extrabold text-base sm:text-lg text-white">Barkada Feasts</p>
+              <p class="text-xs text-emerald-200/80 truncate">Family & Group Dining</p>
+            </div>
+          </div>
+
+          <div class="glass-card rounded-2xl p-4 flex items-center gap-3.5">
+            <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-[#F3E812]/20 border border-[#F3E812]/45 flex items-center justify-center text-[#F3E812] flex-shrink-0">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div class="min-w-0">
+              <p class="font-display font-extrabold text-base sm:text-lg text-white">10AM–10PM</p>
+              <p class="text-xs text-emerald-200/80 truncate">Open Mon – Sun</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 3. INTERACTIVE SIGNATURE MENU & PRE-ORDER SYSTEM                      -->
+    <!-- ===================================================================== -->
+    <section id="menu" class="max-w-7xl mx-auto px-4 sm:px-6 py-16">
+      <div class="text-center max-w-3xl mx-auto mb-10 space-y-3">
+        <span class="inline-block px-3.5 py-1 rounded-full text-xs font-display font-bold tracking-widest uppercase bg-[#5AC22E]/20 text-[#9be870] border border-[#5AC22E]/40">
+          Incredible Delights Kitchen
+        </span>
+        <h2 class="font-logoSerif font-black text-3xl sm:text-5xl text-logo-yellow">
+          Signature Menu
+        </h2>
+        <p class="text-emerald-100/85 text-sm sm:text-base">
+          Freshly cooked to order at Purok-13, Poblacion (Bahbah). Add your favorites to the <span class="text-[#F3E812] font-semibold">Pre-Order Tray</span> to attach them directly to your table booking!
+        </p>
+      </div>
+
+      <!-- Category Filter Tabs & Real-time Search Bar -->
+      <div class="glass-panel rounded-2xl p-3 sm:p-4 mb-8 flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-4">
+        <div id="menu-tabs" class="flex items-center gap-2 overflow-x-auto pb-1 lg:pb-0">
+          <button type="button" onclick="filterMenu('all')" data-cat="all" class="menu-tab active px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap bg-[#F3E812] text-[#042110] shadow-md transition">
+            All
+          </button>
+          <button type="button" onclick="filterMenu('Hero Mains')" data-cat="Hero Mains" class="menu-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap bg-white/5 text-emerald-100 hover:bg-white/15 transition">
+            Hero Mains
+          </button>
+          <button type="button" onclick="filterMenu('Barkada Boodles')" data-cat="Barkada Boodles" class="menu-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap bg-white/5 text-emerald-100 hover:bg-white/15 transition">
+            Barkada Boodles
+          </button>
+          <button type="button" onclick="filterMenu('Sizzlers & Grill')" data-cat="Sizzlers & Grill" class="menu-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap bg-white/5 text-emerald-100 hover:bg-white/15 transition">
+            Sizzlers & Grill
+          </button>
+          <button type="button" onclick="filterMenu('Drinks & Desserts')" data-cat="Drinks & Desserts" class="menu-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap bg-white/5 text-emerald-100 hover:bg-white/15 transition">
+            Drinks & Desserts
+          </button>
+        </div>
+
+        <div class="relative w-full lg:w-72 flex-shrink-0">
+          <svg class="w-4 h-4 absolute left-3.5 top-1/2 -translate-y-1/2 text-emerald-300/70" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+          </svg>
+          <input type="text" id="menu-search" oninput="renderMenu()" placeholder="Search ribs, boodle, sisig..." class="w-full glass-input rounded-xl pl-10 pr-4 py-2.5 text-xs sm:text-sm" />
+        </div>
+      </div>
+
+      <!-- Uniform Height Menu Cards Grid -->
+      <div id="menu-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Populated dynamically via JS -->
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 4. TABLE RESERVATION & LIVE DIGITAL VIP DINING PASS SYSTEM            -->
+    <!-- ===================================================================== -->
+    <section id="reservation" class="max-w-7xl mx-auto px-4 sm:px-6 py-16">
+      <div class="text-center max-w-3xl mx-auto mb-10 space-y-3">
+        <span class="inline-block px-3.5 py-1 rounded-full text-xs font-display font-bold tracking-widest uppercase bg-[#F3E812]/20 text-[#F3E812] border border-[#F3E812]/40">
+          Instant Seat Lock
+        </span>
+        <h2 class="font-logoSerif font-black text-3xl sm:text-5xl text-logo-yellow">
+          Reserve a Table
+        </h2>
+        <p class="text-emerald-100/85 text-sm sm:text-base">
+          Choose your seating zone at Purok-13, Poblacion (Bahbah), select your schedule, and generate an instant Digital VIP Dining Pass.
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-8 items-start">
+        <!-- Left 7 Cols: Zone Selector + Reservation Form -->
+        <div class="lg:col-span-7 glass-panel rounded-3xl p-6 sm:p-8 space-y-7">
+          <!-- Step 1: Visual Zone Selector -->
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <span class="font-display font-bold text-xs sm:text-sm uppercase tracking-wider text-[#F3E812]">
+                1. Choose Dining Zone
+              </span>
+              <span id="selected-zone-badge" class="text-xs font-semibold text-[#9be870]">Selected: Main Dining Hall</span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3" id="seating-zones">
+              <button type="button" onclick="selectZone('Main Dining Hall', this)" class="seat-zone-card active glass-card rounded-2xl p-4 text-left flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-[#5AC22E]/20 border border-[#5AC22E]/45 flex items-center justify-center text-[#9be870] flex-shrink-0">
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M19 9V6a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v3"/><path d="M3 16a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v2H7v-2a2 2 0 0 0-4 0Z"/><path d="M5 18v2"/><path d="M19 18v2"/></svg>
+                </div>
+                <div>
+                  <p class="font-bold text-sm text-white">Main Dining Hall</p>
+                  <p class="text-xs text-emerald-100/80 mt-0.5">Cool AC • Family & Casual Dining</p>
+                </div>
+              </button>
+
+              <button type="button" onclick="selectZone('VIP Hero Booth', this)" class="seat-zone-card glass-card rounded-2xl p-4 text-left flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-[#F3E812]/20 border border-[#F3E812]/45 flex items-center justify-center text-[#F3E812] flex-shrink-0">
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m2 4 3 12h14l3-12-6 7-4-7-4 7-6-7zm3 16h14"/></svg>
+                </div>
+                <div>
+                  <p class="font-bold text-sm text-white">VIP Hero Booth</p>
+                  <p class="text-xs text-emerald-100/80 mt-0.5">Semi-Private Plush Booths & Warm Lighting</p>
+                </div>
+              </button>
+
+              <button type="button" onclick="selectZone('Al Fresco Garden Patio', this)" class="seat-zone-card glass-card rounded-2xl p-4 text-left flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-[#008B3D]/30 border border-[#5AC22E]/45 flex items-center justify-center text-[#7ae549] flex-shrink-0">
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+                </div>
+                <div>
+                  <p class="font-bold text-sm text-white">Al Fresco Garden Patio</p>
+                  <p class="text-xs text-emerald-100/80 mt-0.5">Fresh Evening Breeze & String Lights</p>
+                </div>
+              </button>
+
+              <button type="button" onclick="selectZone('Barkada Boodle Long Table', this)" class="seat-zone-card glass-card rounded-2xl p-4 text-left flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-[#E32626]/20 border border-[#E32626]/45 flex items-center justify-center text-[#ff6b6b] flex-shrink-0">
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                </div>
+                <div>
+                  <p class="font-bold text-sm text-white">Barkada Boodle Long Table</p>
+                  <p class="text-xs text-emerald-100/80 mt-0.5">Group Feast Setup • Birthdays & Reunions</p>
+                </div>
+              </button>
+            </div>
+          </div>
+
+          <!-- Step 2: Guest Details & Time Slot Form -->
+          <form id="booking-form" onsubmit="handleBookingSubmit(event)" class="space-y-5">
+            <p class="font-display font-bold text-xs sm:text-sm uppercase tracking-wider text-[#F3E812]">
+              2. Guest & Schedule Details
+            </p>
+
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label for="res-name" class="block text-xs font-semibold text-emerald-100 mb-1.5">Full Name *</label>
+                <input type="text" id="res-name" required placeholder="Juan Dela Cruz" class="w-full glass-input rounded-xl px-4 py-3 text-sm" />
+              </div>
+              <div>
+                <label for="res-phone" class="block text-xs font-semibold text-emerald-100 mb-1.5">Phone Number (+63) *</label>
+                <input type="tel" id="res-phone" required placeholder="0966 668 2246" class="w-full glass-input rounded-xl px-4 py-3 text-sm" />
+              </div>
+            </div>
+
+            <div class="grid sm:grid-cols-3 gap-4">
+              <div>
+                <label for="res-email" class="block text-xs font-semibold text-emerald-100 mb-1.5">Email Address *</label>
+                <input type="email" id="res-email" required placeholder="guest@email.com" class="w-full glass-input rounded-xl px-4 py-3 text-sm" />
+              </div>
+              <div>
+                <label for="res-date" class="block text-xs font-semibold text-emerald-100 mb-1.5">Reservation Date *</label>
+                <input type="date" id="res-date" required class="w-full glass-input rounded-xl px-4 py-3 text-sm" />
+              </div>
+              <div>
+                <span class="block text-xs font-semibold text-emerald-100 mb-1.5">Guest Count (1–20) *</span>
+                <div class="flex items-center justify-between glass-input rounded-xl px-2 py-1.5">
+                  <button type="button" onclick="adjustGuestCount(-1)" aria-label="Decrease Guests" class="w-9 h-9 rounded-lg bg-white/10 hover:bg-[#E32626]/30 text-white font-bold text-base flex items-center justify-center transition">−</button>
+                  <span id="guest-count-display" class="font-display font-bold text-sm text-[#F3E812]">4 Guests</span>
+                  <button type="button" onclick="adjustGuestCount(1)" aria-label="Increase Guests" class="w-9 h-9 rounded-lg bg-white/10 hover:bg-[#5AC22E]/30 text-white font-bold text-base flex items-center justify-center transition">+</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Interactive Time Slot Pills -->
+            <div>
+              <span class="block text-xs font-semibold text-emerald-100 mb-2">Preferred Dining Time Slot *</span>
+              <div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5" id="time-slots">
+                <button type="button" onclick="selectTimeSlot('11:00 AM', this)" class="time-pill py-2.5 px-3 rounded-xl text-xs font-bold glass-card text-emerald-100">11:00 AM</button>
+                <button type="button" onclick="selectTimeSlot('12:30 PM', this)" class="time-pill py-2.5 px-3 rounded-xl text-xs font-bold glass-card text-emerald-100">12:30 PM</button>
+                <button type="button" onclick="selectTimeSlot('2:00 PM', this)" class="time-pill py-2.5 px-3 rounded-xl text-xs font-bold glass-card text-emerald-100">2:00 PM</button>
+                <button type="button" onclick="selectTimeSlot('5:30 PM', this)" class="time-pill py-2.5 px-3 rounded-xl text-xs font-bold glass-card text-emerald-100">5:30 PM</button>
+                <button type="button" onclick="selectTimeSlot('7:00 PM', this)" class="time-pill active py-2.5 px-3 rounded-xl text-xs font-bold bg-[#F3E812] text-[#042110] shadow-md">7:00 PM</button>
+                <button type="button" onclick="selectTimeSlot('8:30 PM', this)" class="time-pill py-2.5 px-3 rounded-xl text-xs font-bold glass-card text-emerald-100">8:30 PM</button>
+              </div>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label for="res-occasion" class="block text-xs font-semibold text-emerald-100 mb-1.5">Occasion</label>
+                <select id="res-occasion" class="w-full glass-input rounded-xl px-4 py-3 text-sm">
+                  <option value="Casual Family Dining">Casual Family Dining</option>
+                  <option value="Birthday Celebration">Birthday Celebration</option>
+                  <option value="Anniversary / Date Night">Anniversary / Date Night</option>
+                  <option value="Barkada Boodle Feast">Barkada Boodle Feast</option>
+                  <option value="Fiesta / Family Reunion">Fiesta / Family Reunion</option>
+                  <option value="Office / Team Lunch">Office / Team Lunch</option>
+                </select>
+              </div>
+              <div>
+                <label for="res-notes" class="block text-xs font-semibold text-emerald-100 mb-1.5">Special Requests (Optional)</label>
+                <input type="text" id="res-notes" placeholder="High chair, birthday greeting, allergies..." class="w-full glass-input rounded-xl px-4 py-3 text-sm" />
+              </div>
+            </div>
+
+            <!-- Attached Pre-Order Items Preview Box -->
+            <div class="glass-card rounded-2xl p-4 space-y-2.5 border border-[#5AC22E]/35">
+              <div class="flex items-center justify-between gap-3">
+                <div class="flex items-center gap-3">
+                  <input type="checkbox" id="attach-preorder" checked class="w-4 h-4 accent-[#F3E812] rounded cursor-pointer" />
+                  <label for="attach-preorder" class="cursor-pointer">
+                    <span class="block text-sm font-bold text-white">Attach Pre-Order Tray Items</span>
+                    <span id="booking-cart-summary" class="text-xs text-emerald-200/85">Currently 0 items in Pre-Order tray (₱0)</span>
+                  </label>
+                </div>
+                <button type="button" onclick="toggleCartDrawer(true)" class="text-xs font-bold text-[#F3E812] hover:underline whitespace-nowrap">
+                  Edit Tray
+                </button>
+              </div>
+              <div id="booking-attached-list" class="hidden pt-2 border-t border-white/10 text-xs text-[#9be870] space-y-1"></div>
+            </div>
+
+            <button type="submit" class="w-full btn-brand-yellow py-4 rounded-2xl font-display font-black text-xs sm:text-sm tracking-wider uppercase flex items-center justify-center gap-2.5">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+                <path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/><path d="m9 12 2 2 4-4"/>
+              </svg>
+              <span>Confirm Reservation & Generate VIP Pass</span>
+            </button>
+          </form>
+        </div>
+
+        <!-- Right 5 Cols: Live-Updating Digital VIP Dining Pass -->
+        <div class="lg:col-span-5 space-y-6">
+          <div id="vip-pass-card" class="glass-panel rounded-3xl p-6 sm:p-8 border-2 border-[#F3E812]/55 relative overflow-hidden">
+            <div class="flex items-center justify-between border-b border-dashed border-white/20 pb-4 mb-5 gap-3">
+              <div class="flex items-center gap-3">
+                <svg viewBox="0 0 400 400" class="w-10 h-10 flex-shrink-0" aria-hidden="true">
+                  <circle cx="200" cy="200" r="192" fill="#5AC22E" />
+                  <circle cx="200" cy="200" r="176" fill="#FFFFFF" />
+                  <circle cx="200" cy="200" r="160" fill="#008B3D" />
+                  <circle cx="200" cy="202" r="96" fill="#FFFFFF" />
+                  <circle cx="200" cy="202" r="82" fill="#008B3D" />
+                  <polygon points="200,310 207,328 226,328 211,339 216,357 200,346 184,357 189,339 174,328 193,328" fill="#E32626" />
+                </svg>
+                <div>
+                  <span class="text-[10px] font-display font-bold uppercase tracking-widest text-[#F3E812]">Digital Dining Pass</span>
+                  <h3 class="font-logoSerif font-black text-lg text-white leading-tight">Incredible Food House</h3>
+                </div>
+              </div>
+              <div class="text-right flex-shrink-0">
+                <span id="pass-status-badge" class="inline-block px-3 py-1 rounded-full text-[11px] font-bold uppercase bg-[#5AC22E]/25 text-[#9be870] border border-[#5AC22E]/45">
+                  Live Preview
+                </span>
+                <p id="pass-ref-id" class="font-mono text-xs text-[#F3E812] mt-1 font-bold">IFH-2026-READY</p>
+              </div>
+            </div>
+
+            <div class="space-y-3.5 text-sm">
+              <div class="flex justify-between gap-4">
+                <span class="text-emerald-200/75 flex-shrink-0">Guest Name</span>
+                <span id="pass-name" class="font-bold text-white text-right truncate">Your Name Here</span>
+              </div>
+              <div class="flex justify-between gap-4">
+                <span class="text-emerald-200/75 flex-shrink-0">Dining Zone</span>
+                <span id="pass-zone" class="font-bold text-[#F3E812] text-right">Main Dining Hall</span>
+              </div>
+              <div class="flex justify-between gap-4">
+                <span class="text-emerald-200/75 flex-shrink-0">Date & Time</span>
+                <span id="pass-datetime" class="font-bold text-white text-right">Select Date • 7:00 PM</span>
+              </div>
+              <div class="flex justify-between gap-4">
+                <span class="text-emerald-200/75 flex-shrink-0">Party Size</span>
+                <span id="pass-guests" class="font-bold text-white text-right">4 Guests</span>
+              </div>
+              <div class="flex justify-between gap-4">
+                <span class="text-emerald-200/75 flex-shrink-0">Occasion</span>
+                <span id="pass-occasion" class="font-bold text-[#9be870] text-right">Casual Family Dining</span>
+              </div>
+              <div class="flex justify-between gap-4 pt-2 border-t border-white/10">
+                <span class="text-emerald-200/75 flex-shrink-0">Pre-Order Tray</span>
+                <span id="pass-preorder" class="font-bold text-[#F3E812] text-right">0 items (₱0)</span>
+              </div>
+            </div>
+
+            <!-- Inline Confirmation Banner (Shown on Submit) -->
+            <div id="booking-confirmed-banner" class="hidden mt-5 p-3.5 rounded-2xl bg-[#5AC22E]/25 border border-[#5AC22E]/55 text-xs text-emerald-100 leading-relaxed">
+              <strong class="text-[#F3E812] block mb-0.5">Table Locked at Purok-13, Poblacion (Bahbah)!</strong>
+              Your VIP pass is active. Present this reference code upon arrival or call 0966 668 2246 for changes.
+            </div>
+
+            <!-- QR & Copy Booking Details Footer -->
+            <div class="mt-6 pt-5 border-t border-dashed border-white/20 flex items-center justify-between gap-3">
+              <div class="flex items-center gap-3 min-w-0">
+                <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-white p-1.5 flex items-center justify-center shadow-inner flex-shrink-0">
+                  <svg viewBox="0 0 36 36" class="w-full h-full fill-[#03180c]" aria-hidden="true">
+                    <rect x="2" y="2" width="10" height="10" />
+                    <rect x="4" y="4" width="6" height="6" fill="#fff" />
+                    <rect x="5" y="5" width="4" height="4" />
+                    <rect x="24" y="2" width="10" height="10" />
+                    <rect x="26" y="4" width="6" height="6" fill="#fff" />
+                    <rect x="27" y="5" width="4" height="4" />
+                    <rect x="2" y="24" width="10" height="10" />
+                    <rect x="4" y="26" width="6" height="6" fill="#fff" />
+                    <rect x="5" y="27" width="4" height="4" />
+                    <rect x="15" y="4" width="4" height="4" />
+                    <rect x="14" y="14" width="8" height="8" />
+                    <rect x="25" y="16" width="5" height="5" />
+                    <rect x="16" y="26" width="6" height="6" />
+                    <rect x="26" y="25" width="8" height="8" />
+                  </svg>
+                </div>
+                <div class="min-w-0">
+                  <p class="text-xs font-bold text-white truncate">Purok-13 Front Desk</p>
+                  <p class="text-[11px] text-emerald-200/75 leading-snug">Priority check-in pass</p>
+                </div>
+              </div>
+              <button type="button" onclick="copyBookingPass()" class="px-3.5 py-2.5 rounded-xl glass-card text-xs font-bold text-[#F3E812] hover:text-white flex items-center gap-1.5 flex-shrink-0">
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>
+                </svg>
+                <span>Copy Details</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- VIP Celebration Perk Box -->
+          <div class="glass-card rounded-2xl p-5 flex items-start gap-4">
+            <div class="w-11 h-11 rounded-xl bg-[#E32626]/20 border border-[#E32626]/45 flex items-center justify-center text-[#ff6b6b] flex-shrink-0">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <polyline points="20 12 20 22 4 22 4 12"/><rect width="20" height="5" x="2" y="7"/><line x1="12" x2="12" y1="22" y2="7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/>
+              </svg>
+            </div>
+            <div>
+              <h4 class="font-bold text-sm text-white">Birthday & Barkada VIP Perk</h4>
+              <p class="text-xs text-emerald-100/85 mt-1 leading-relaxed">
+                Celebrating a birthday or anniversary in Bahbah? Select it under Occasion for a complimentary <strong class="text-[#F3E812]">Incredible Delights Lava Cake</strong>!
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 5. HERO GALLERY & CUSTOMER REVIEWS                                    -->
+    <!-- ===================================================================== -->
+    <section id="reviews" class="max-w-7xl mx-auto px-4 sm:px-6 py-16">
+      <div class="text-center max-w-3xl mx-auto mb-12 space-y-3">
+        <span class="inline-block px-3.5 py-1 rounded-full text-xs font-display font-bold tracking-widest uppercase bg-[#E32626]/20 text-[#ff8585] border border-[#E32626]/40">
+          Good Food ★ Great Mood
+        </span>
+        <h2 class="font-logoSerif font-black text-3xl sm:text-5xl text-logo-yellow">
+          Gallery & Local Reviews
+        </h2>
+        <p class="text-emerald-100/85 text-sm sm:text-base">
+          See why families, barkadas, and travelers in Poblacion (Bahbah), Agusan del Sur rave about Incredible Food House.
+        </p>
+      </div>
+
+      <!-- Gallery Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-12">
+        <div class="glass-card rounded-2xl overflow-hidden group relative h-64">
+          <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80" onerror="this.src='https://placehold.co/600x400/062614/F3E812?text=Hickory+BBQ+Ribs'" alt="Incredible Food House Hickory Ribs" class="w-full h-full object-cover transition duration-500 group-hover:scale-110" />
+          <div class="absolute inset-0 bg-gradient-to-t from-[#03180c] via-[#03180c]/35 to-transparent p-4 flex flex-col justify-end">
+            <span class="text-[11px] font-bold uppercase text-[#F3E812]">Signature Grill</span>
+            <p class="font-bold text-white text-sm">Incredible Hickory Ribs</p>
+          </div>
+        </div>
+
+        <div class="glass-card rounded-2xl overflow-hidden group relative h-64">
+          <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=800&q=80" onerror="this.src='https://placehold.co/600x400/062614/5AC22E?text=Barkada+Boodle+Feast'" alt="Barkada Boodle Feast" class="w-full h-full object-cover transition duration-500 group-hover:scale-110" />
+          <div class="absolute inset-0 bg-gradient-to-t from-[#03180c] via-[#03180c]/35 to-transparent p-4 flex flex-col justify-end">
+            <span class="text-[11px] font-bold uppercase text-[#9be870]">Group Feasts</span>
+            <p class="font-bold text-white text-sm">Barkada Boodle & Sizzlers</p>
+          </div>
+        </div>
+
+        <div class="glass-card rounded-2xl overflow-hidden group relative h-64">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80" onerror="this.src='https://placehold.co/600x400/062614/F3E812?text=Cozy+Dining+Hall'" alt="Dining Hall" class="w-full h-full object-cover transition duration-500 group-hover:scale-110" />
+          <div class="absolute inset-0 bg-gradient-to-t from-[#03180c] via-[#03180c]/35 to-transparent p-4 flex flex-col justify-end">
+            <span class="text-[11px] font-bold uppercase text-[#F3E812]">Warm Ambience</span>
+            <p class="font-bold text-white text-sm">Purok-13 Family & VIP Hall</p>
+          </div>
+        </div>
+
+        <div class="glass-card rounded-2xl overflow-hidden group relative h-64">
+          <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=800&q=80" onerror="this.src='https://placehold.co/600x400/062614/5AC22E?text=Refreshing+Coolers'" alt="Refreshing Coolers" class="w-full h-full object-cover transition duration-500 group-hover:scale-110" />
+          <div class="absolute inset-0 bg-gradient-to-t from-[#03180c] via-[#03180c]/35 to-transparent p-4 flex flex-col justify-end">
+            <span class="text-[11px] font-bold uppercase text-[#9be870]">Incredible Delights</span>
+            <p class="font-bold text-white text-sm">Zesty Calamansi & Fruit Coolers</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Aligned Testimonials Grid -->
+      <div class="grid md:grid-cols-3 gap-6">
+        <article class="glass-card rounded-2xl p-6 flex flex-col justify-between space-y-4">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="text-[#F3E812] font-bold tracking-wider text-sm">★★★★★</span>
+              <span class="text-[11px] px-2.5 py-0.5 rounded-full bg-[#5AC22E]/20 text-[#9be870] font-semibold">Verified Diner</span>
+            </div>
+            <p class="text-emerald-50/90 text-sm leading-relaxed">
+              "Best food house in Poblacion Bahbah! We reserved a long table for our family reunion and ordered the Incredible Barkada Boodle Feast. Super generous portions and very accommodating staff!"
+            </p>
+          </div>
+          <div class="flex items-center gap-3 pt-3 border-t border-white/10">
+            <div class="w-10 h-10 rounded-full bg-gradient-to-br from-[#F3E812] to-[#008B3D] flex items-center justify-center font-bold text-[#042110] text-sm flex-shrink-0">MR</div>
+            <div>
+              <p class="text-sm font-bold text-white">Mark Anthony Reyes</p>
+              <p class="text-xs text-emerald-200/70">Poblacion (Bahbah), Prosperidad</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="glass-card rounded-2xl p-6 flex flex-col justify-between space-y-4">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="text-[#F3E812] font-bold tracking-wider text-sm">★★★★★</span>
+              <span class="text-[11px] px-2.5 py-0.5 rounded-full bg-[#5AC22E]/20 text-[#9be870] font-semibold">Verified Diner</span>
+            </div>
+            <p class="text-emerald-50/90 text-sm leading-relaxed">
+              "Super convenient location right at Purok-13! Their Sizzling Pork Sisig and Garlic Butter Shrimp are unmatched in Agusan del Sur. Plus it's so easy to message them at 0966 668 2246 for advance orders."
+            </p>
+          </div>
+          <div class="flex items-center gap-3 pt-3 border-t border-white/10">
+            <div class="w-10 h-10 rounded-full bg-gradient-to-br from-[#5AC22E] to-[#008B3D] flex items-center justify-center font-bold text-white text-sm flex-shrink-0">CL</div>
+            <div>
+              <p class="text-sm font-bold text-white">Clarissa Mae Lim</p>
+              <p class="text-xs text-emerald-200/70">San Francisco, Agusan del Sur</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="glass-card rounded-2xl p-6 flex flex-col justify-between space-y-4">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="text-[#F3E812] font-bold tracking-wider text-sm">★★★★★</span>
+              <span class="text-[11px] px-2.5 py-0.5 rounded-full bg-[#5AC22E]/20 text-[#9be870] font-semibold">Verified Diner</span>
+            </div>
+            <p class="text-emerald-50/90 text-sm leading-relaxed">
+              "Incredible Food House never disappoints! Fall-off-the-bone Hickory Ribs, icy Calamansi Pandan coolers, and a super welcoming vibe. Truly Good Food, Great Mood!"
+            </p>
+          </div>
+          <div class="flex items-center gap-3 pt-3 border-t border-white/10">
+            <div class="w-10 h-10 rounded-full bg-gradient-to-br from-[#E32626] to-[#F3E812] flex items-center justify-center font-bold text-[#042110] text-sm flex-shrink-0">JD</div>
+            <div>
+              <p class="text-sm font-bold text-white">Engr. Jerome Dizon</p>
+              <p class="text-xs text-emerald-200/70">Bahbah, Agusan del Sur</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 6. LOCATION, INTERACTIVE GOOGLE MAP & EXACT CONTACT DETAILS           -->
+    <!-- ===================================================================== -->
+    <section id="contact" class="max-w-7xl mx-auto px-4 sm:px-6 py-16">
+      <div class="text-center max-w-3xl mx-auto mb-12 space-y-3">
+        <span class="inline-block px-3.5 py-1 rounded-full text-xs font-display font-bold tracking-widest uppercase bg-[#5AC22E]/20 text-[#9be870] border border-[#5AC22E]/40">
+          Visit Us in Bahbah
+        </span>
+        <h2 class="font-logoSerif font-black text-3xl sm:text-5xl text-logo-yellow">
+          Location & Contact
+        </h2>
+        <p class="text-emerald-100/85 text-sm sm:text-base">
+          Find us at <strong>Purok-13, Poblacion (Bahbah), Agusan del Sur 8500</strong>. Call, text, or email us directly for table reservations, takeaway orders, and catering packages.
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-8 items-stretch">
+        <!-- Left 6 Cols: Interactive Google Map + Direct Contact Cards -->
+        <div class="lg:col-span-6 flex flex-col gap-5">
+          <div class="glass-panel rounded-3xl p-3 sm:p-4 border border-[#5AC22E]/40 flex-grow flex flex-col">
+            <div class="relative w-full h-72 sm:h-80 rounded-2xl overflow-hidden border border-white/15">
+              <iframe
+                title="Incredible Food House Location - Purok-13, Poblacion (Bahbah), Agusan del Sur 8500"
+                src="https://maps.google.com/maps?q=Poblacion%20Bah-Bah%20Prosperidad%20Agusan%20del%20Sur%208500&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                class="w-full h-full border-0"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+            </div>
+
+            <div class="pt-4 px-2 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div>
+                <p class="font-logoSerif font-black text-base text-[#F3E812]">Incredible Food House</p>
+                <p class="text-xs text-emerald-100">Purok-13, Poblacion (Bahbah), Agusan del Sur 8500</p>
+              </div>
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Purok-13+Poblacion+Bahbah+Agusan+del+Sur+8500"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-brand-emerald px-4 py-2.5 rounded-xl text-xs font-display font-bold uppercase text-white inline-flex items-center justify-center gap-2 whitespace-nowrap">
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <polygon points="3 11 22 2 13 21 11 13 3 11"/>
+                </svg>
+                <span>Open in Google Maps</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Exact Address, Phone & Email Glass Cards -->
+          <div class="grid sm:grid-cols-2 gap-4">
+            <!-- Phone Numbers Card -->
+            <div class="glass-card rounded-2xl p-5 space-y-2.5">
+              <div class="flex items-center justify-between">
+                <div class="w-10 h-10 rounded-xl bg-[#F3E812]/20 text-[#F3E812] flex items-center justify-center">
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                  </svg>
+                </div>
+                <button type="button" onclick="copyText('0966 668 2246 / 0910 329 2194', 'Contact numbers copied!')" class="text-[11px] font-bold text-[#9be870] hover:text-[#F3E812] px-2.5 py-1 rounded-lg bg-white/5">
+                  Copy Numbers
+                </button>
+              </div>
+              <h4 class="font-bold text-sm text-white">Contact Numbers</h4>
+              <div class="space-y-1 text-xs">
+                <a href="tel:+639666682246" class="block font-bold text-[#F3E812] hover:underline">0966 668 2246 (Globe)</a>
+                <a href="tel:+639103292194" class="block font-bold text-[#9be870] hover:underline">0910 329 2194 (Smart/TNT)</a>
+              </div>
+            </div>
+
+            <!-- Email & Hours Card -->
+            <div class="glass-card rounded-2xl p-5 space-y-2.5">
+              <div class="flex items-center justify-between">
+                <div class="w-10 h-10 rounded-xl bg-[#5AC22E]/20 text-[#9be870] flex items-center justify-center">
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                  </svg>
+                </div>
+                <button type="button" onclick="copyText('incredibledelights@gmail.com', 'Email address copied!')" class="text-[11px] font-bold text-[#9be870] hover:text-[#F3E812] px-2.5 py-1 rounded-lg bg-white/5">
+                  Copy Email
+                </button>
+              </div>
+              <h4 class="font-bold text-sm text-white">Email & Hours</h4>
+              <a href="mailto:incredibledelights@gmail.com" class="block text-xs font-bold text-[#F3E812] hover:underline truncate">incredibledelights@gmail.com</a>
+              <p class="text-xs text-emerald-200/80">Open Daily • 10:00 AM – 10:00 PM</p>
+            </div>
+          </div>
+
+          <!-- Full Address Banner Card -->
+          <div class="glass-card rounded-2xl p-4 flex items-center justify-between gap-3">
+            <div class="flex items-center gap-3 min-w-0">
+              <div class="w-10 h-10 rounded-xl bg-[#E32626]/20 border border-[#E32626]/40 text-[#ff6b6b] flex items-center justify-center flex-shrink-0">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 0 1 0-5 2.5 2.5 0 0 1 0 5z"/>
+                </svg>
+              </div>
+              <div class="min-w-0">
+                <p class="text-[11px] uppercase tracking-wider font-bold text-[#9be870]">Official Address</p>
+                <p class="text-xs sm:text-sm font-bold text-white">Purok-13, Poblacion (Bahbah), Agusan del Sur 8500</p>
+              </div>
+            </div>
+            <button type="button" onclick="copyText('Purok-13, Poblacion (Bahbah), Agusan del Sur 8500', 'Full address copied!')" class="px-3 py-2 rounded-xl bg-white/10 hover:bg-[#F3E812] text-xs font-bold text-[#F3E812] hover:text-[#042110] transition flex-shrink-0">
+              Copy
+            </button>
+          </div>
+        </div>
+
+        <!-- Right 6 Cols: Contact & Private Catering Inquiry Form -->
+        <div class="lg:col-span-6 glass-panel rounded-3xl p-6 sm:p-8 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-2 mb-2">
+              <span class="w-2.5 h-2.5 rounded-full bg-[#F3E812]"></span>
+              <span class="text-xs font-display font-bold uppercase tracking-widest text-[#F3E812]">Direct Inquiry</span>
+            </div>
+            <h3 class="font-logoSerif font-black text-2xl sm:text-3xl text-white mb-2">
+              Contact & Catering
+            </h3>
+            <p class="text-emerald-100/85 text-sm mb-6">
+              Planning a fiesta, birthday celebration, or office catering in Bahbah or anywhere in Agusan del Sur? Send us a message below.
+            </p>
+
+            <form id="contact-form" onsubmit="handleContactSubmit(event)" class="space-y-4">
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="contact-name" class="block text-xs font-semibold text-emerald-100 mb-1.5">Your Name *</label>
+                  <input type="text" id="contact-name" required placeholder="Maria Santos" class="w-full glass-input rounded-xl px-4 py-3 text-sm" />
+                </div>
+                <div>
+                  <label for="contact-info" class="block text-xs font-semibold text-emerald-100 mb-1.5">Phone or Email *</label>
+                  <input type="text" id="contact-info" required placeholder="0966... or maria@email.com" class="w-full glass-input rounded-xl px-4 py-3 text-sm" />
+                </div>
+              </div>
+
+              <div>
+                <label for="contact-topic" class="block text-xs font-semibold text-emerald-100 mb-1.5">Inquiry Type</label>
+                <select id="contact-topic" class="w-full glass-input rounded-xl px-4 py-3 text-sm">
+                  <option value="General Dining Inquiry">General Dining Question</option>
+                  <option value="Private Catering & Fiesta Package">Private Catering & Fiesta Package</option>
+                  <option value="Barkada Boodle Advance Order">Barkada Boodle Advance Order</option>
+                  <option value="Full Venue / Hall Reservation">Full Venue / Hall Reservation</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="contact-message" class="block text-xs font-semibold text-emerald-100 mb-1.5">Message *</label>
+                <textarea id="contact-message" rows="4" required placeholder="Tell us about your event date, estimated guests, or inquiry..." class="w-full glass-input rounded-xl px-4 py-3 text-sm"></textarea>
+              </div>
+
+              <button type="submit" class="w-full btn-brand-emerald py-4 rounded-2xl font-display font-extrabold text-xs sm:text-sm tracking-wider uppercase text-white flex items-center justify-center gap-2.5">
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+                  <line x1="22" x2="11" y1="2" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                </svg>
+                <span>Send Message to Incredible Food House</span>
+              </button>
+            </form>
+
+            <!-- Inline Contact Confirmation Banner -->
+            <div id="contact-confirmation" class="hidden mt-4 p-4 rounded-2xl bg-[#5AC22E]/25 border border-[#5AC22E]/50 text-xs text-emerald-100">
+              <strong class="text-[#F3E812] block mb-0.5">Message Sent!</strong>
+              <span id="contact-confirmation-text">Thank you for contacting Incredible Food House. We will reach out shortly!</span>
+            </div>
+          </div>
+
+          <div class="mt-6 pt-5 border-t border-white/10 flex flex-wrap items-center justify-between gap-3">
+            <span class="text-xs text-emerald-200/75">Direct Email: <strong class="text-white">incredibledelights@gmail.com</strong></span>
+            <div class="flex items-center gap-2.5">
+              <button type="button" onclick="showToast('Follow Incredible Food House on Facebook!')" class="px-3 py-1.5 rounded-xl glass-card text-xs font-semibold text-[#9be870] hover:text-white">Facebook</button>
+              <button type="button" onclick="showToast('Follow @IncredibleDelights on Instagram!')" class="px-3 py-1.5 rounded-xl glass-card text-xs font-semibold text-[#F3E812] hover:text-white">Instagram</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- 7. GLASSMORPHIC FOOTER                                                -->
+  <!-- ===================================================================== -->
+  <footer class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 pt-6 pb-12">
+    <div class="glass-panel rounded-3xl p-8 sm:p-10 border border-[#5AC22E]/30">
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 pb-8 border-b border-white/10">
+        <div class="space-y-3">
+          <div class="flex items-center gap-3">
+            <svg viewBox="0 0 400 400" class="w-10 h-10 flex-shrink-0" aria-hidden="true">
+              <circle cx="200" cy="200" r="192" fill="#5AC22E" />
+              <circle cx="200" cy="200" r="176" fill="#FFFFFF" />
+              <circle cx="200" cy="200" r="160" fill="#008B3D" />
+              <circle cx="200" cy="202" r="96" fill="#FFFFFF" />
+              <circle cx="200" cy="202" r="82" fill="#008B3D" />
+              <polygon points="200,310 207,328 226,328 211,339 216,357 200,346 184,357 189,339 174,328 193,328" fill="#E32626" />
+            </svg>
+            <h3 class="font-logoSerif font-black text-lg text-logo-yellow leading-tight">Incredible Food House</h3>
+          </div>
+          <p class="text-xs font-bold tracking-widest text-[#9be870] uppercase">GOOD FOOD <span class="text-[#E32626]">★</span> GREAT MOOD</p>
+          <p class="text-xs text-emerald-100/80 leading-relaxed">
+            Serving hearty Filipino dishes, sizzling favorites, and Barkada Boodle feasts in Poblacion (Bahbah), Agusan del Sur.
+          </p>
+        </div>
+
+        <div class="space-y-2.5">
+          <h4 class="font-display font-bold text-xs uppercase tracking-widest text-white">Navigation</h4>
+          <ul class="space-y-2 text-xs text-emerald-100/85">
+            <li><a href="#home" class="hover:text-[#F3E812] transition">Home</a></li>
+            <li><a href="#menu" class="hover:text-[#F3E812] transition">Signature Menu</a></li>
+            <li><a href="#reservation" class="hover:text-[#F3E812] transition">Reserve a Table</a></li>
+            <li><a href="#reviews" class="hover:text-[#F3E812] transition">Gallery & Local Reviews</a></li>
+            <li><a href="#contact" class="hover:text-[#F3E812] transition">Location & Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="space-y-2.5">
+          <h4 class="font-display font-bold text-xs uppercase tracking-widest text-white">Visit & Contact</h4>
+          <p class="text-xs text-emerald-100/85 leading-relaxed">Purok-13, Poblacion (Bahbah), Agusan del Sur 8500</p>
+          <p class="text-xs text-[#F3E812] font-semibold">0966 668 2246 / 0910 329 2194</p>
+          <p class="text-xs text-[#9be870]">incredibledelights@gmail.com</p>
+          <p class="text-xs text-emerald-200/75">Open Daily: 10:00 AM – 10:00 PM</p>
+        </div>
+
+        <div class="space-y-3">
+          <h4 class="font-display font-bold text-xs uppercase tracking-widest text-white">Incredible Delights Club</h4>
+          <p class="text-xs text-emerald-100/85">Subscribe for payday Boodle promos & seasonal menu updates!</p>
+          <form onsubmit="handleNewsletter(event)" class="flex gap-2">
+            <input type="email" required placeholder="Enter email..." class="w-full glass-input rounded-xl px-3.5 py-2.5 text-xs" />
+            <button type="submit" class="btn-brand-yellow px-4 py-2.5 rounded-xl font-display font-bold text-xs uppercase">Join</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-emerald-200/70">
+        <p>© 2026 Incredible Food House • Purok-13, Poblacion (Bahbah), Agusan del Sur 8500.</p>
+        <p class="text-[#F3E812] font-medium">Good Food ★ Great Mood</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- SLIDE-OUT GLASS PRE-ORDER TRAY DRAWER                                 -->
+  <!-- ===================================================================== -->
+  <div id="cart-backdrop" onclick="toggleCartDrawer(false)" class="fixed inset-0 bg-[#021108]/80 backdrop-blur-sm z-50 hidden opacity-0 transition-opacity duration-300"></div>
+  <aside id="cart-drawer" aria-label="Pre-Order Tray" class="fixed top-0 right-0 h-full w-full max-w-md glass-panel border-l border-[#5AC22E]/45 z-50 translate-x-full transition-transform duration-300 flex flex-col justify-between p-6">
+    <div>
+      <div class="flex items-center justify-between pb-4 border-b border-white/15">
+        <div class="flex items-center gap-2.5">
+          <svg class="w-5 h-5 text-[#F3E812]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2v0a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/>
+          </svg>
+          <h3 class="font-logoSerif font-black text-lg text-white">Pre-Order Tray</h3>
+        </div>
+        <button type="button" onclick="toggleCartDrawer(false)" aria-label="Close Pre-Order Tray" class="w-9 h-9 rounded-xl glass-card flex items-center justify-center text-emerald-100 hover:text-white">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M18 6 6 18"/><path d="m6 6 12 12"/>
+          </svg>
+        </button>
+      </div>
+      <p class="text-xs text-emerald-100/80 mt-2">
+        Pre-selected dishes attach directly to your table reservation so our Purok-13 kitchen prepares them hot upon your arrival.
+      </p>
+    </div>
+
+    <!-- Cart Items Container -->
+    <div id="cart-items-container" class="flex-grow overflow-y-auto my-4 space-y-3 pr-1"></div>
+
+    <!-- Live Subtotal, Service Fee & Total Calculation -->
+    <div class="pt-4 border-t border-white/15 space-y-3">
+      <div class="space-y-1.5 text-xs">
+        <div class="flex justify-between text-emerald-100/85">
+          <span>Subtotal</span>
+          <span id="cart-subtotal">₱0</span>
+        </div>
+        <div class="flex justify-between text-emerald-200/70">
+          <span>Service Charge (5%)</span>
+          <span id="cart-service">₱0</span>
+        </div>
+        <div class="flex justify-between items-center text-sm pt-2 border-t border-white/10">
+          <span class="font-bold text-white">Estimated Total</span>
+          <span id="cart-total" class="font-display font-black text-xl text-[#F3E812]">₱0</span>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-2 gap-3 pt-1">
+        <button type="button" onclick="clearCart()" class="py-3 rounded-xl glass-card text-xs font-bold text-emerald-100 hover:text-[#ff6b6b]">
+          Clear Tray
+        </button>
+        <button type="button" onclick="attachTrayToReservation()" class="btn-brand-yellow py-3 rounded-xl font-display font-bold text-xs uppercase text-center flex items-center justify-center gap-1.5">
+          <span>Attach to Booking</span>
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ===================================================================== -->
+  <!-- CUSTOM GLASS TOAST NOTIFICATION                                       -->
+  <!-- ===================================================================== -->
+  <div id="toast-notification" role="status" aria-live="polite" class="fixed bottom-5 right-5 left-5 sm:left-auto z-50 pointer-events-none translate-y-24 opacity-0 transition-all duration-300">
+    <div class="glass-panel rounded-2xl px-5 py-3.5 border border-[#F3E812]/55 shadow-2xl flex items-center gap-3 sm:max-w-sm ml-auto">
+      <div class="w-8 h-8 rounded-full bg-[#5AC22E]/25 text-[#F3E812] flex items-center justify-center flex-shrink-0">
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+      </div>
+      <p id="toast-message" class="text-xs sm:text-sm font-semibold text-white">Action completed!</p>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- CLEAN JAVASCRIPT APPLICATION LOGIC                                    -->
+  <!-- ===================================================================== -->
+  <script>
+    // 1. SIGNATURE MENU DATA (Philippine Pesos)
+    const menuItems = [
+      {
+        id: 1,
+        name: "Incredible Food House Hickory Ribs",
+        category: "Hero Mains",
+        price: 485,
+        tag: "House Signature",
+        tagColor: "bg-[#F3E812]/25 text-[#F3E812] border-[#F3E812]/50",
+        desc: "Slow-smoked tender pork ribs glazed in our sweet-smoky signature BBQ sauce, served with buttered corn & Java rice.",
+        img: "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=700&q=80"
+      },
+      {
+        id: 2,
+        name: "Sizzling Incredible Pork Sisig",
+        category: "Sizzlers & Grill",
+        price: 265,
+        tag: "Bestseller",
+        tagColor: "bg-[#E32626]/25 text-[#ff8585] border-[#E32626]/50",
+        desc: "Crispy chopped pork maskara & belly tossed with calamansi, chili, red onions, and topped with egg on a sizzling hotplate.",
+        img: "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=700&q=80"
+      },
+      {
+        id: 3,
+        name: "Golden Garlic Butter Shrimp",
+        category: "Hero Mains",
+        price: 345,
+        tag: "Chef's Choice",
+        tagColor: "bg-[#5AC22E]/25 text-[#9be870] border-[#5AC22E]/50",
+        desc: "Plump Mindanao tiger prawns sautéed in roasted golden garlic, rich butter, and sweet chili glaze.",
+        img: "https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=700&q=80"
+      },
+      {
+        id: 4,
+        name: "Incredible Barkada Boodle Feast (5–6 Pax)",
+        category: "Barkada Boodles",
+        price: 1499,
+        tag: "Best Value",
+        tagColor: "bg-[#F3E812]/25 text-[#F3E812] border-[#F3E812]/50",
+        desc: "Colossal feast with Crispy Pata, Grilled Liempo, Garlic Butter Shrimp, Calamari, Chicken Inasal, Java Rice & 1 Pitcher Iced Tea.",
+        img: "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=700&q=80"
+      },
+      {
+        id: 5,
+        name: "Bahbah Fiesta Banquet Platter (8–10 Pax)",
+        category: "Barkada Boodles",
+        price: 2399,
+        tag: "VIP Group",
+        tagColor: "bg-[#E32626]/25 text-[#ff8585] border-[#E32626]/50",
+        desc: "Full slab Hickory Ribs, 2 Sizzling Sisig Platters, Buttered Crabs, Crispy Kare-Kare, Pancit Canton, Rice Platter & 2 Pitchers Cooler.",
+        img: "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=700&q=80"
+      },
+      {
+        id: 6,
+        name: "Incredible Double Smash Burger",
+        category: "Hero Mains",
+        price: 295,
+        tag: "Crowd Favorite",
+        tagColor: "bg-[#5AC22E]/25 text-[#9be870] border-[#5AC22E]/50",
+        desc: "Two flame-seared pure beef patties with aged cheddar, crispy bacon, caramelized onions, and house sauce on brioche with fries.",
+        img: "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=700&q=80"
+      },
+      {
+        id: 7,
+        name: "Honey-Garlic Glazed Wings (12 Pcs)",
+        category: "Sizzlers & Grill",
+        price: 325,
+        tag: "Crispy Crunch",
+        tagColor: "bg-[#F3E812]/25 text-[#F3E812] border-[#F3E812]/50",
+        desc: "Double-crunch chicken wings glazed in sticky honey-sriracha garlic butter, served with creamy ranch dip.",
+        img: "https://images.unsplash.com/photo-1527477396000-e27163b481c2?auto=format&fit=crop&w=700&q=80"
+      },
+      {
+        id: 8,
+        name: "Loaded Nacho & Fries Tower",
+        category: "Drinks & Desserts",
+        price: 235,
+        tag: "Shareable",
+        tagColor: "bg-[#5AC22E]/25 text-[#9be870] border-[#5AC22E]/50",
+        desc: "Crispy fries & tortilla chips piled high with seasoned ground beef, melted cheddar sauce, jalapeños & fresh salsa.",
+        img: "https://images.unsplash.com/photo-1513456852971-30c0b8199d4d?auto=format&fit=crop&w=700&q=80"
+      },
+      {
+        id: 9,
+        name: "Emerald Calamansi-Pandan Pitcher",
+        category: "Drinks & Desserts",
+        price: 165,
+        tag: "Refreshing",
+        tagColor: "bg-[#5AC22E]/25 text-[#9be870] border-[#5AC22E]/50",
+        desc: "Freshly squeezed Agusan calamansi infused with fragrant pandan syrup, crushed ice, and mint leaves (Good for 4 glasses).",
+        img: "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=700&q=80"
+      }
+    ];
+
+    // Application State
+    let currentCategory = 'all';
+    let cart = [];
+    let selectedZone = 'Main Dining Hall';
+    let selectedTime = '7:00 PM';
+    let guestCount = 4;
+
+    // 2. RENDER MENU CARDS
+    function renderMenu() {
+      const grid = document.getElementById('menu-grid');
+      const searchInput = document.getElementById('menu-search');
+      const query = searchInput ? searchInput.value.toLowerCase().trim() : '';
+
+      const filtered = menuItems.filter(item => {
+        const matchesCat = currentCategory === 'all' || item.category === currentCategory;
+        const matchesQuery = item.name.toLowerCase().includes(query) || item.desc.toLowerCase().includes(query) || item.tag.toLowerCase().includes(query);
+        return matchesCat && matchesQuery;
+      });
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full glass-panel rounded-2xl p-10 text-center space-y-2">
+            <p class="font-display font-bold text-lg text-white">No dishes matched "${query}"</p>
+            <p class="text-xs text-emerald-100/80">Try clearing your search or selecting another category tab.</p>
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(item => `
+        <article class="glass-card rounded-2xl overflow-hidden flex flex-col justify-between group">
+          <div>
+            <div class="relative h-48 overflow-hidden">
+              <img
+                src="${item.img}"
+                onerror="this.src='https://placehold.co/600x400/062614/F3E812?text=${encodeURIComponent(item.name)}'"
+                alt="${item.name}"
+                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-[#03180c]/90 via-transparent to-transparent"></div>
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-lg text-[11px] font-bold uppercase border backdrop-blur-md ${item.tagColor}">
+                ${item.tag}
+              </span>
+              <span class="absolute bottom-3 right-3 px-3 py-1 rounded-xl bg-[#03180c]/90 border border-[#F3E812]/45 font-display font-black text-base text-[#F3E812]">
+                ₱${item.price.toLocaleString()}
+              </span>
+            </div>
+
+            <div class="p-5">
+              <span class="text-[11px] font-semibold uppercase tracking-wider text-[#9be870]">${item.category}</span>
+              <h3 class="font-logoSerif font-bold text-base sm:text-lg text-white group-hover:text-[#F3E812] transition-colors mt-0.5">
+                ${item.name}
+              </h3>
+              <p class="text-emerald-100/80 text-xs sm:text-sm mt-2 leading-relaxed">
+                ${item.desc}
+              </p>
+            </div>
+          </div>
+
+          <div class="px-5 pb-5 pt-2">
+            <button
+              type="button"
+              onclick="addToCartById(${item.id})"
+              class="w-full py-3 px-4 rounded-xl bg-white/10 hover:bg-[#F3E812] text-white hover:text-[#042110] border border-[#5AC22E]/35 hover:border-[#F3E812] font-display font-bold text-xs uppercase tracking-wider transition flex items-center justify-center gap-2">
+              <span>+ Add to Tray</span>
+            </button>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function filterMenu(category) {
+      currentCategory = category;
+      document.querySelectorAll('.menu-tab').forEach(btn => {
+        if (btn.dataset.cat === category) {
+          btn.className = 'menu-tab active px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap bg-[#F3E812] text-[#042110] shadow-md transition';
+        } else {
+          btn.className = 'menu-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap bg-white/5 text-emerald-100 hover:bg-white/15 transition';
+        }
+      });
+      renderMenu();
+    }
+
+    // 3. PRE-ORDER TRAY CART LOGIC
+    function addToCartById(id) {
+      const product = menuItems.find(p => p.id === id);
+      if (!product) return;
+
+      const existing = cart.find(c => c.id === id);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push({ id: product.id, name: product.name, price: product.price, qty: 1 });
+      }
+      updateCartUI();
+      showToast(`Added "${product.name}" to Pre-Order Tray!`);
+    }
+
+    function changeQty(id, delta) {
+      const idx = cart.findIndex(c => c.id === id);
+      if (idx === -1) return;
+      cart[idx].qty += delta;
+      if (cart[idx].qty <= 0) {
+        cart.splice(idx, 1);
+      }
+      updateCartUI();
+    }
+
+    function clearCart() {
+      cart = [];
+      updateCartUI();
+      showToast('Pre-Order tray cleared.');
+    }
+
+    function getCartTotals() {
+      const totalCount = cart.reduce((sum, item) => sum + item.qty, 0);
+      const subtotal = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+      const serviceFee = Math.round(subtotal * 0.05);
+      const grandTotal = subtotal + serviceFee;
+      return { totalCount, subtotal, serviceFee, grandTotal };
+    }
+
+    function updateCartUI() {
+      const { totalCount, subtotal, serviceFee, grandTotal } = getCartTotals();
+
+      document.getElementById('nav-cart-count').textContent = totalCount;
+      document.getElementById('cart-subtotal').textContent = `₱${subtotal.toLocaleString()}`;
+      document.getElementById('cart-service').textContent = `₱${serviceFee.toLocaleString()}`;
+      document.getElementById('cart-total').textContent = `₱${grandTotal.toLocaleString()}`;
+      document.getElementById('booking-cart-summary').textContent =
+        `Currently ${totalCount} item${totalCount === 1 ? '' : 's'} in Pre-Order tray (Est. Total: ₱${grandTotal.toLocaleString()})`;
+
+      const attachedListEl = document.getElementById('booking-attached-list');
+      if (cart.length > 0) {
+        attachedListEl.classList.remove('hidden');
+        attachedListEl.innerHTML = cart.map(item =>
+          `<div class="flex justify-between"><span>• ${item.qty}x ${item.name}</span><span class="font-semibold text-[#F3E812]">₱${(item.price * item.qty).toLocaleString()}</span></div>`
+        ).join('');
+      } else {
+        attachedListEl.classList.add('hidden');
+        attachedListEl.innerHTML = '';
+      }
+
+      const container = document.getElementById('cart-items-container');
+      if (cart.length === 0) {
+        container.innerHTML = `
+          <div class="glass-card rounded-2xl p-8 text-center space-y-2 my-8">
+            <p class="font-bold text-sm text-white">Your Pre-Order Tray is Empty</p>
+            <p class="text-xs text-emerald-200/75">Add signature dishes from the menu so our chefs can prepare them for your table!</p>
+          </div>
+        `;
+      } else {
+        container.innerHTML = cart.map(item => `
+          <div class="glass-card rounded-2xl p-3.5 flex items-center justify-between gap-3">
+            <div class="min-w-0">
+              <p class="font-bold text-xs sm:text-sm text-white truncate">${item.name}</p>
+              <p class="text-xs text-[#F3E812] font-semibold">₱${(item.price * item.qty).toLocaleString()} <span class="text-emerald-200/70 font-normal">(₱${item.price} ea)</span></p>
+            </div>
+            <div class="flex items-center gap-2 flex-shrink-0">
+              <button type="button" onclick="changeQty(${item.id}, -1)" aria-label="Decrease quantity" class="w-7 h-7 rounded-lg bg-white/10 hover:bg-[#E32626]/30 text-white text-xs font-bold">−</button>
+              <span class="text-xs font-bold w-5 text-center">${item.qty}</span>
+              <button type="button" onclick="changeQty(${item.id}, 1)" aria-label="Increase quantity" class="w-7 h-7 rounded-lg bg-white/10 hover:bg-[#5AC22E]/30 text-white text-xs font-bold">+</button>
+            </div>
+          </div>
+        `).join('');
+      }
+      syncPassPreview();
+    }
+
+    function toggleCartDrawer(open) {
+      const drawer = document.getElementById('cart-drawer');
+      const backdrop = document.getElementById('cart-backdrop');
+      if (open) {
+        backdrop.classList.remove('hidden');
+        requestAnimationFrame(() => {
+          backdrop.classList.remove('opacity-0');
+          drawer.classList.remove('translate-x-full');
+        });
+      } else {
+        backdrop.classList.add('opacity-0');
+        drawer.classList.add('translate-x-full');
+        setTimeout(() => {
+          backdrop.classList.add('hidden');
+        }, 300);
+      }
+    }
+
+    function attachTrayToReservation() {
+      toggleCartDrawer(false);
+      document.getElementById('attach-preorder').checked = true;
+      syncPassPreview();
+      const resSection = document.getElementById('reservation');
+      if (resSection) {
+        resSection.scrollIntoView({ behavior: 'smooth' });
+      }
+      showToast('Pre-Order Tray attached to your table booking!');
+    }
+
+    // 4. RESERVATION & DIGITAL VIP PASS LOGIC
+    function selectZone(zoneName, btnEl) {
+      selectedZone = zoneName;
+      document.getElementById('selected-zone-badge').textContent = `Selected: ${zoneName}`;
+      document.querySelectorAll('.seat-zone-card').forEach(card => card.classList.remove('active'));
+      btnEl.classList.add('active');
+      syncPassPreview();
+    }
+
+    function selectTimeSlot(timeStr, btnEl) {
+      selectedTime = timeStr;
+      document.querySelectorAll('.time-pill').forEach(pill => {
+        pill.className = 'time-pill py-2.5 px-3 rounded-xl text-xs font-bold glass-card text-emerald-100';
+      });
+      btnEl.className = 'time-pill active py-2.5 px-3 rounded-xl text-xs font-bold bg-[#F3E812] text-[#042110] shadow-md';
+      syncPassPreview();
+    }
+
+    function adjustGuestCount(delta) {
+      guestCount = Math.min(20, Math.max(1, guestCount + delta));
+      document.getElementById('guest-count-display').textContent = `${guestCount} Guest${guestCount === 1 ? '' : 's'}`;
+      syncPassPreview();
+    }
+
+    function syncPassPreview() {
+      const nameVal = document.getElementById('res-name').value.trim() || 'Your Name Here';
+      const dateVal = document.getElementById('res-date').value || 'Select Date';
+      const occasionVal = document.getElementById('res-occasion').value;
+      const attachPreorder = document.getElementById('attach-preorder').checked;
+      const { totalCount, grandTotal } = getCartTotals();
+
+      document.getElementById('pass-name').textContent = nameVal;
+      document.getElementById('pass-zone').textContent = selectedZone;
+      document.getElementById('pass-datetime').textContent = `${dateVal} • ${selectedTime}`;
+      document.getElementById('pass-guests').textContent = `${guestCount} Guest${guestCount === 1 ? '' : 's'}`;
+      document.getElementById('pass-occasion').textContent = occasionVal;
+      document.getElementById('pass-preorder').textContent = attachPreorder
+        ? `${totalCount} item${totalCount === 1 ? '' : 's'} (₱${grandTotal.toLocaleString()})`
+        : 'Order Upon Arrival';
+    }
+
+    function handleBookingSubmit(e) {
+      e.preventDefault();
+      syncPassPreview();
+
+      const randomCode = Math.floor(1000 + Math.random() * 9000);
+      const refId = `IFH-2026-${randomCode}`;
+
+      document.getElementById('pass-ref-id').textContent = refId;
+      const badge = document.getElementById('pass-status-badge');
+      badge.textContent = 'CONFIRMED ✓';
+      badge.className = 'inline-block px-3 py-1 rounded-full text-[11px] font-bold uppercase bg-[#5AC22E]/35 text-[#F3E812] border border-[#F3E812]/55';
+
+      document.getElementById('booking-confirmed-banner').classList.remove('hidden');
+
+      const passCard = document.getElementById('vip-pass-card');
+      passCard.classList.add('ring-2', 'ring-[#F3E812]');
+      passCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
+
+      showToast(`Reservation Confirmed! VIP Pass ${refId} generated.`);
+    }
+
+    function copyText(textToCopy, successMsg) {
+      const tempInput = document.createElement('textarea');
+      tempInput.value = textToCopy;
+      tempInput.style.position = 'fixed';
+      tempInput.style.opacity = '0';
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      document.execCommand('copy');
+      document.body.removeChild(tempInput);
+      showToast(successMsg);
+    }
+
+    function copyBookingPass() {
+      const ref = document.getElementById('pass-ref-id').textContent;
+      const name = document.getElementById('pass-name').textContent;
+      const zone = document.getElementById('pass-zone').textContent;
+      const dt = document.getElementById('pass-datetime').textContent;
+      const guests = document.getElementById('pass-guests').textContent;
+      const preorder = document.getElementById('pass-preorder').textContent;
+
+      const summary = `INCREDIBLE FOOD HOUSE VIP PASS\nRef: ${ref}\nGuest: ${name}\nZone: ${zone}\nSchedule: ${dt}\nParty Size: ${guests}\nPre-Order: ${preorder}\nAddress: Purok-13, Poblacion (Bahbah), Agusan del Sur 8500\nContact: 0966 668 2246 / 0910 329 2194\nEmail: incredibledelights@gmail.com`;
+      copyText(summary, 'Booking pass details copied to clipboard!');
+    }
+
+    // 5. CONTACT & NEWSLETTER HANDLERS
+    function handleContactSubmit(e) {
+      e.preventDefault();
+      const name = document.getElementById('contact-name').value.trim();
+      const topic = document.getElementById('contact-topic').value;
+      const confBox = document.getElementById('contact-confirmation');
+      const confText = document.getElementById('contact-confirmation-text');
+
+      confText.textContent = `Thank you, ${name}! Your "${topic}" message has been received by Incredible Food House (Purok-13, Poblacion Bahbah). We will reply shortly!`;
+      confBox.classList.remove('hidden');
+
+      e.target.reset();
+      showToast(`Message sent! Thank you, ${name}.`);
+    }
+
+    function handleNewsletter(e) {
+      e.preventDefault();
+      e.target.reset();
+      showToast('Welcome to the Incredible Delights Club!');
+    }
+
+    // 6. MOBILE MENU & TOAST NOTIFICATIONS
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobile-menu');
+      const btn = document.getElementById('mobile-menu-btn');
+      const hamIcon = document.getElementById('hamburger-icon');
+      const closeIcon = document.getElementById('close-menu-icon');
+
+      const isHidden = menu.classList.toggle('hidden');
+      btn.setAttribute('aria-expanded', String(!isHidden));
+      hamIcon.classList.toggle('hidden', !isHidden);
+      closeIcon.classList.toggle('hidden', isHidden);
+    }
+
+    function closeMobileMenu() {
+      const menu = document.getElementById('mobile-menu');
+      const btn = document.getElementById('mobile-menu-btn');
+      const hamIcon = document.getElementById('hamburger-icon');
+      const closeIcon = document.getElementById('close-menu-icon');
+
+      menu.classList.add('hidden');
+      btn.setAttribute('aria-expanded', 'false');
+      hamIcon.classList.remove('hidden');
+      closeIcon.classList.add('hidden');
+    }
+
+    let toastTimer;
+    function showToast(msg) {
+      const toast = document.getElementById('toast-notification');
+      document.getElementById('toast-message').textContent = msg;
+      toast.classList.remove('translate-y-24', 'opacity-0');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('translate-y-24', 'opacity-0');
+      }, 3600);
+    }
+
+    // 7. AMBIENT LIME, EMERALD & YELLOW PARTICLE CANVAS
+    function initCosmicCanvas() {
+      const canvas = document.getElementById('cosmic-canvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+      let particles = [];
+
+      function resize() {
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+        particles = Array.from({ length: 65 }, () => ({
+          x: Math.random() * canvas.width,
+          y: Math.random() * canvas.height,
+          r: Math.random() * 1.9 + 0.6,
+          alpha: Math.random(),
+          speed: (Math.random() * 0.015) + 0.004,
+          color: Math.random() > 0.65 ? '#F3E812' : (Math.random() > 0.3 ? '#5AC22E' : '#ffffff')
+        }));
+      }
+
+      function animate() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        for (const p of particles) {
+          p.alpha += p.speed;
+          const opacity = 0.22 + Math.abs(Math.sin(p.alpha)) * 0.68;
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+          ctx.fillStyle = p.color;
+          ctx.globalAlpha = opacity;
+          ctx.fill();
+        }
+        ctx.globalAlpha = 1;
+        requestAnimationFrame(animate);
+      }
+
+      window.addEventListener('resize', resize);
+      resize();
+      animate();
+    }
+
+    // INITIALIZE APPLICATION ON LOAD
+    window.addEventListener('DOMContentLoaded', () => {
+      const dateInput = document.getElementById('res-date');
+      const today = new Date();
+      const tomorrow = new Date(today);
+      tomorrow.setDate(today.getDate() + 1);
+
+      const formatISO = (d) => {
+        const year = d.getFullYear();
+        const month = String(d.getMonth() + 1).padStart(2, '0');
+        const day = String(d.getDate()).padStart(2, '0');
+        return `${year}-${month}-${day}`;
+      };
+
+      dateInput.min = formatISO(today);
+      dateInput.value = formatISO(tomorrow);
+
+      ['res-name', 'res-date', 'res-occasion', 'attach-preorder'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) {
+          el.addEventListener('input', syncPassPreview);
+          el.addEventListener('change', syncPassPreview);
+        }
+      });
+
+      renderMenu();
+      updateCartUI();
+      syncPassPreview();
+      initCosmicCanvas();
+    });
+  </script>
+</body>
+</html>
